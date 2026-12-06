@@ -1,0 +1,126 @@
+[
+  {
+    "id": 1,
+    "name_th": "อรรครส ผัดไทยสูตรโคราช",
+    "name_en": "Pad Thai Korat",
+    "brand": "อรรครส",
+    "price": 45,
+    "image": "https://images.unsplash.com/photo-1569721231932-94a5783315e5?w=500&q=80",
+    "category": "อาหารสำเร็จรูป",
+    "description_th": "ผัดไทยสูตรต้นตำรับจากนครราชสีมา รสชาติกลมกล่อม หอมมะขามแขก ใส่กุ้งสด ถั่วงอก และมะนาวสด พร้อมปรุงใน 3 นาที",
+    "description_en": "Authentic Korat-style Pad Thai with tamarind flavor, fresh shrimp, bean sprouts, and lime. Ready in 3 minutes.",
+    "features": [
+      "รสชาติเข้มข้น ต้นตำรับโคราช",
+      "ปรุงง่าย เพียงเติมน้ำร้อน 3 นาที",
+      "มีกุ้งสดและถั่วงอกครบในซอง",
+      "เหมาะสำหรับมื้อเร่งด่วน"
+    ],
+    "nutrition": {
+      "พลังงาน": "478 แคลอรี่",
+      "โปรตีน": "16.7 กรัม",
+      "ไขมัน": "17.2 กรัม",
+      "คาร์โบไฮเดรต": "62 กรัม"
+    },
+    "weight": "60 กรัม",
+    "cook_time": "3 นาที"
+  },
+  {
+    "id": 2,
+    "name_th": "แม่มะลิ สุกี้หยวน",
+    "name_en": "Suki Yuan",
+    "brand": "แม่มะลิ",
+    "price": 35,
+    "image": "https://images.unsplash.com/photo-1559338352-14d3c790935e?w=500&q=80",
+    "category": "อาหารสำเร็จรูป",
+    "description_th": "สุกี้หยวนรสชาติเข้มข้น หอมอร่อย ถูกปากคนทุกวัย เส้นเหนียวนุ่ม พร้อมเนื้อหมูบดและผักสด เตรียมพร้อมใน 3 นาที",
+    "description_en": "Delicious Suki Yuan with savory broth, tender noodles, minced pork, and vegetables. Ready in 3 minutes.",
+    "features": [
+      "รสชาติกลมกล่อม หอมอร่อย",
+      "เส้นเหนียวนุ่ม ละมุนลิ้น",
+      "มีเนื้อหมูบดและผักครบถ้วน",
+      "ปรุงง่าย เพียง 3 นาที"
+    ],
+    "nutrition": {
+      "พลังงาน": "290 แคลอรี่",
+      "โปรตีน": "13 กรัม",
+      "ไขมัน": "8 กรัม",
+      "คาร์โบไฮเดรต": "45 กรัม"
+    },
+    "weight": "60 กรัม",
+    "cook_time": "3 นาที"
+  },
+  {
+    "id": 3,
+    "name_th": "แม่มะลิ สุกี้หยวน รสต้มยำ",
+    "name_en": "Suki Yuan Tom Yum",
+    "brand": "แม่มะลิ",
+    "price": 38,
+    "image": "https://images.unsplash.com/photo-1543360627-12ab298494ec?w=500&q=80",
+    "category": "อาหารสำเร็จรูป",
+    "description_th": "สุกี้หยวนรสต้มยำเข้มข้น เผ็ดเปรี้ยวลงตัว หอมสมุนไพรไทย ใส่กุ้งสดและมะนาว พร้อมทานใน 3 นาที",
+    "description_en": "Tom Yum flavored Suki Yuan with spicy and sour taste, Thai herbs, fresh shrimp, and lime. Ready in 3 minutes.",
+    "features": [
+      "รสต้มยำเข้มข้น เผ็ดเปรี้ยวลงตัว",
+      "หอมสมุนไพรไทยแท้",
+      "มีกุ้งสดและมะนาวครบในซอง",
+      "ปรุงง่าย เพียง 3 นาที"
+    ],
+    "nutrition": {
+      "พลังงาน": "270 แคลอรี่",
+      "โปรตีน": "12 กรัม",
+      "ไขมัน": "9 กรัม",
+      "คาร์โบไฮเดรต": "42 กรัม"
+    },
+    "weight": "55 กรัม",
+    "cook_time": "3 นาที"
+  },
+  {
+    "id": 4,
+    "name_th": "โนโล ต้มยำกุ้งมะนาวส้มจีบ",
+    "name_en": "Tom Yum Goong Lime",
+    "brand": "โนโล",
+    "price": 32,
+    "image": "https://images.unsplash.com/photo-1586994600923-88011d78af7b?w=500&q=80",
+    "category": "อาหารสำเร็จรูป",
+    "description_th": "ต้มยำกุ้งมะนาวส้มจีบ รสชาติเข้มข้น หอมมะนาวสดและสมุนไพรไทย มีกุ้งตัวโต พร้อมทานใน 3 นาที",
+    "description_en": "Tom Yum Goong with fresh lime and Thai herbs, big shrimp pieces. Ready in 3 minutes.",
+    "features": [
+      "รสต้มยำเข้มข้น หอมมะนาวสด",
+      "กุ้งตัวโต เนื้อแน่น",
+      "สมุนไพรไทยครบถ้วน",
+      "ปรุงง่าย เพียง 3 นาที"
+    ],
+    "nutrition": {
+      "พลังงาน": "280 แคลอรี่",
+      "โปรตีน": "15 กรัม",
+      "ไขมัน": "7 กรัม",
+      "คาร์โบไฮเดรต": "48 กรัม"
+    },
+    "weight": "65 กรัม",
+    "cook_time": "3 นาที"
+  },
+  {
+    "id": 5,
+    "name_th": "พอยเซียน ยาดมสมุนไพร",
+    "name_en": "Poy-Sian Nasal Inhaler",
+    "brand": "พอยเซียน",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1583454008172-f76e4270e83b?w=500&q=80",
+    "category": "ผลิตภัณฑ์สุขภาพ",
+    "description_th": "ยาดมสมุนไพรพอยเซียน บรรเทาอาการคัดจมูก หวัด หายใจไม่สะดวก ผสมสมุนไพรธรรมชาติ หอมสดชื่น บรรเทาได้ทันที",
+    "description_en": "Poy-Sian herbal nasal inhaler for congestion, cold, and breathing relief. Natural herbs, refreshing scent.",
+    "features": [
+      "บรรเทาคัดจมูกและหวัด",
+      "สมุนไพรธรรมชาติ 100%",
+      "หอมสดชื่น หายใจสะดวก",
+      "พกพาสะดวก ใช้ได้ทุกที่"
+    ],
+    "nutrition": {
+      "ส่วนประกอบ": "Melhol, Camphor, Borneol, Peppermint Oil",
+      "ปริมาณ": "หลอดละ 0.8 กรัม",
+      "จำนวน": "3 หลอดต่อกล่อง"
+    },
+    "weight": "2.4 กรัม",
+    "cook_time": "ใช้ได้ทันที"
+  }
+]

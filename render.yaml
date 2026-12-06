@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: mujaproducts-shop
+    env: static
+    buildCommand: echo "Static site ready"
+    startCommand: npx serve -s . -p $PORT
+    envVars:
+      - key: NODE_VERSION
+        value: 18

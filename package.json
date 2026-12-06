@@ -1,0 +1,13 @@
+{
+  "name": "mujaproducts-modern-shop",
+  "version": "1.0.0",
+  "description": "Modern e-commerce website for Thai instant food products",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo \"Static site - deploy to Render.com\"",
+    "dev": "echo \"Open index.html in browser\""
+  },
+  "keywords": ["ecommerce", "thai-food", "modern", "responsive"],
+  "author": "Muja Products",
+  "license": "MIT"
+}

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muja Products - ร้านค้าออนไลน์ อาหารสำเร็จรูปไทย</title>
+    <meta name="description" content="ร้านค้าออนไลน์สไตล์โมเดิร์น ขายอาหารสำเร็จรูปไทย ผัดไทย สุกี้หยวน ต้มยำกุ้ง ยาดมพอยเซียน และอื่นๆ">
+    <meta name="keywords" content="อาหารสำเร็จรูป, ผัดไทย, สุกี้หยวน, ต้มยำกุ้ง, ยาดม, พอยเซียน, ร้านค้าออนไลน์">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3C🛒%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🛒</span>
+                <span class="logo-text">Muja<span class="accent">Products</span></span>
+            </div>
+            
+            <div class="nav-center">
+                <a href="#" class="nav-link active">หน้าหลัก</a>
+                <a href="#" class="nav-link">สินค้าทั้งหมด</a>
+                <a href="#" class="nav-link">เกี่ยวกับเรา</a>
+                <a href="#" class="nav-link">ติดต่อเรา</a>
+            </div>
+            
+            <div class="nav-right">
+                <button class="device-toggle" id="deviceToggle" title="สลับมุมมอง PC/Mobile">
+                    <span id="deviceIcon">💻</span>
+                    <span id="deviceText">PC</span>
+                </button>
+                <a href="cart.html" class="nav-cart" id="cartLink">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="nav-menu" id="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-main">อาหารสำเร็จรูป</span>
+                    <span class="title-sub">สไตล์ไทย แท้จริง</span>
+                </h1>
+                <p class="hero-description">
+                    คัดสรรสินค้าคุณจากภาพจริง อร่อยถูกปาก ใส่ใจทุกคำ ปรุงง่าย พร้อมส่งถึงบ้านคุณ
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary btn-large">
+                        🛍️ เลือกซื้อสินค้า
+                    </a>
+                    <a href="cart.html" class="btn btn-outline btn-large">
+                        🛒 ดูตะกร้าสินค้า
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <img src="https://images.unsplash.com/photo-1569721231932-94a5783315e5?w=400&q=80" alt="Pad Thai" class="floating-img">
+                    <div class="card-glow"></div>
+                </div>
+                <div class="floating-card card-2">
+                    <img src="https://images.unsplash.com/photo-1559338352-14d3c790935e?w=400&q=80" alt="Suki Yuan" class="floating-img">
+                    <div class="card-glow"></div>
+                </div>
+                <div class="floating-card card-3">
+                    <img src="https://images.unsplash.com/photo-1543360627-12ab298494ec?w=400&q=80" alt="Tom Yum" class="floating-img">
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>เลื่อนลงเพื่อดูสินค้า</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">ทำไมต้องเลือกเรา?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📸</div>
+                    <h3>จากภาพจริง</h3>
+                    <p>สินค้าทุกชิ้นดึงจากภาพจริงของคุณ มั่นใจในคุณภาพ</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>ปรุงง่าย 3 นาที</h3>
+                    <p>พร้อมทานในเวลาอันสั้น เหมาะสำหรับคนยุคใหม่</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>จัดส่งรวดเร็ว</h3>
+                    <p>ส่งทั่วไทย ถึงมือคุณภายใน 2-3 วัน</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>ชำระเงินปลอดภัย</h3>
+                    <p>รองรับทุกช่องทางการชำระเงิน</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">สินค้าขายดี</h2>
+                <p class="section-subtitle">คัดสรรมาแล้วจากภาพสินค้าจริงของคุณ</p>
+                <div class="filter-btns">
+                    <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+                    <button class="filter-btn" data-filter="อาหารสำเร็จรูป">อาหารสำเร็จรูป</button>
+                    <button class="filter-btn" data-filter="ผลิตภัณฑ์สุขภาพ">ผลิตภัณฑ์สุขภาพ</button>
+                </div>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be injected by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-container">
+            <h2>รับข่าวสารและโปรโมชันก่อนใคร</h2>
+            <p>สมัครรับจดหมายข่าวของเรา พร้อมรับส่วนลดพิเศษสำหรับลูกค้าใหม่</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="อีเมลของคุณ" required>
+                <button type="submit" class="btn btn-primary">สมัครสมาชิก</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <span class="logo-icon">🛒</span>
+                        <span class="logo-text">Muja<span class="accent">Products</span></span>
+                    </div>
+                    <p class="footer-desc">ร้านค้าออนไลน์สไตล์โมเดิร์น คัดสรรอาหารสำเร็จรูปไทยคุณภาพจากภาพจริง</p>
+                </div>
+                <div class="footer-links">
+                    <h4>หมวดหมู่สินค้า</h4>
+                    <ul>
+                        <li><a href="#">อาหารสำเร็จรูป</a></li>
+                        <li><a href="#">เส้นก๋วยเตี๋ยว</a></li>
+                        <li><a href="#">ซอสและเครื่องปรุง</a></li>
+                        <li><a href="#">ผลิตภัณฑ์สุขภาพ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>บริการลูกค้า</h4>
+                    <ul>
+                        <li><a href="#">วิธีการสั่งซื้อ</a></li>
+                        <li><a href="#">ติดตามพัสดุ</a></li>
+                        <li><a href="#">นโยบายคืนสินค้า</a></li>
+                        <li><a href="#">คำถามที่พบบ่อย</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>ติดต่อเรา</h4>
+                    <p>📧 info@mujaproducts.au</p>
+                    <p>📞 02-123-4567</p>
+                    <p>📍 กรุงเทพมหานคร ประเทศไทย</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Line Official</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Muja Products. สงวนลิขสิทธิ์โดย</p>
+                <p>พร้อมอัปโหลด GitHub และ Deploy บน Render.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div class="cart-notification" id="cartNotification">
+        <div class="notification-content">
+            <span class="notification-icon">✅</span>
+            <span class="notification-message" id="notificationMessage">เพิ่มสินค้าลงตะกร้าแล้ว!</span>
+            <button class="notification-close" id="notificationClose">&times;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตะกร้าสินค้า - Muja Products</title>
+    <meta name="description" content="ตะกร้าสินค้าของคุณ - ร้านค้าออนไลน์อาหารสำเร็จรูปไทย">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3C🛒%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🛒</span>
+                <span class="logo-text">Muja<span class="accent">Products</span></span>
+            </div>
+
+            <div class="nav-center">
+                <a href="index.html" class="nav-link">หน้าหลัก</a>
+                <a href="index.html#products" class="nav-link">สินค้าทั้งหมด</a>
+                <a href="#" class="nav-link">เกี่ยวกับเรา</a>
+                <a href="#" class="nav-link">ติดต่อเรา</a>
+            </div>
+
+            <div class="nav-right">
+                <button class="device-toggle" id="deviceToggle" title="สลับมุมมอง PC/Mobile">
+                    <span id="deviceIcon">💻</span>
+                    <span id="deviceText">PC</span>
+                </button>
+                <a href="cart.html" class="nav-cart" id="cartLink">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="nav-menu" id="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตะกร้าสินค้า - Muja Products</title>
+    <meta name="description" content="ตะกร้าสินค้าของคุณ ร้านค้าออนไลน์ Muja Products">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Cart Page Content -->
+    <section class="cart-page" style="padding: 100px 0 4rem;">
+        <div class="container">
+            <div class="cart-header">
+                <h1 class="cart-title">🛒 ตะกร้าสินค้าของคุณ</h1>
+                <p class="cart-subtitle">ตรวจสอบสินค้าก่อนชำระเงิน</p>
+            </div>
+
+            <div class="cart-layout">
+                <!-- Cart Items -->
+                <div class="cart-items-section">
+                    <div class="cart-items" id="cartItems">
+                        <!-- Cart items will be injected here -->
+                    </div>
+
+                    <!-- Empty Cart State -->
+                    <div class="cart-empty" id="cartEmpty" style="display: none;">
+                        <div class="empty-icon">🛒</div>
+                        <h2>ตะกร้าสินค้าว่าง</h2>
+                        <p>คุณยังไม่มีสินค้าในตะกร้า</p>
+                        <a href="index.html#products" class="btn btn-primary btn-large">ไปเลือกซื้อสินค้า</a>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="cart-summary-section">
+                    <div class="cart-summary">
+                        <h2 class="summary-title">สรุปรายการสั่งซื้อ</h2>
+                        
+                        <div class="summary-row">
+                            <span>ยอดรวมสินค้า:</span>
+                            <span id="summarySubtotal">฿0</span>
+                        </div>
+                        
+                        <div class="summary-row">
+                            <span>ค่าจัดส่ง:</span>
+                            <span id="summaryShipping">ฟรี</span>
+                        </div>
+                        
+                        <div class="summary-row total">
+                            <span>รวมทั้งหมด:</span>
+                            <span id="summaryTotal">฿0</span>
+                        </div>
+
+                        <div class="summary-divider"></div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <span class="logo-icon">🛒</span>
+                        <span class="logo-text">Muja<span class="accent">Products</span></span>
+                    </div>
+                    <p class="footer-desc">ร้านค้าออนไลน์สไตล์โมเดิร์น คัดสรรอาหารสำเร็จรูปไทยคุณภาพจากภาพจริง</p>
+                </div>
+                <div class="footer-links">
+                    <h4>หมวดหมู่สินค้า</h4>
+                    <ul>
+                        <li><a href="index.html#products">อาหารสำเร็จรูป</a></li>
+                        <li><a href="#">เส้นก๋วยเตี๋ยว</a></li>
+                        <li><a href="#">ซอสและเครื่องปรุง</a></li>
+                        <li><a href="#">ผลิตภัณฑ์สุขภาพ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>บริการลูกค้า</h4>
+                    <ul>
+                        <li><a href="#">วิธีการสั่งซื้อ</a></li>
+                        <li><a href="#">ติดตามพัสดุ</a></li>
+                        <li><a href="#">นโยบายคืนสินค้า</a></li>
+                        <li><a href="#">คำถามที่พบบ่อย</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>ติดต่อเรา</h4>
+                    <p>📧 info@mujaproducts.au</p>
+                    <p>📞 02-123-4567</p>
+                    <p>📍 กรุงเทพมหานคร ประเทศไทย</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Line Official</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Muja Products. สงวนลิขสิทธิ์โดย</p>
+                <p>พร้อมอัปโหลด GitHub และ Deploy บน Render.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+                        <div class="promo-code">
+                            <input type="text" id="promoInput" placeholder="ใส่รหัสส่วนลด">
+                            <button class="btn btn-outline" id="promoBtn">ใช้รหัสส่วนลด</button>
+                        </div>
+
+                        <button class="btn btn-primary btn-large cart-checkout-btn" id="checkoutBtn" disabled>
+                            💳 ชำระเงิน
+                        </button>
+
+                        <p class="checkout-note">
+                            การชำระเงินปลอดภัย รองรับบัตรเครดิต, พร้อมเพย์, และเงินสดเมื่อจัดส่ง
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3C🛒%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🛒</span>
+                <span class="logo-text">Muja<span class="accent">Products</span></span>
+            </div>
+            
+            <div class="nav-center">
+                <a href="index.html" class="nav-link">หน้าหลัก</a>
+                <a href="#" class="nav-link active">ตะกร้าสินค้า</a>
+            </div>
+            
+            <div class="nav-right">
+                <button class="device-toggle" id="deviceToggle" title="สลับมุมมอง PC/Mobile">
+                    <span id="deviceIcon">💻</span>
+                    <span id="deviceText">PC</span>
+                </button>
+                <a href="cart.html" class="nav-cart nav-cart-active">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+                <button class="nav-menu" id="navMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Page -->
+    <section class="cart-page">
+        <div class="container">
+            <div class="cart-header">
+                <h1 class="page-title">🛒 ตะกร้าสินค้าของคุณ</h1>
+                <a href="index.html" class="btn btn-outline" id="backToShop">
+                    ← กลับไปเลือกซื้อสินค้า
+                </a>
+            </div>
+
+            <div class="cart-layout">
+                <div class="cart-items-section">
+                    <div class="cart-items" id="cartItems">
+                        <!-- Cart items will be injected by JavaScript -->
+                    </div>
+                    
+                    <div class="cart-empty" id="cartEmpty" style="display: none;">
+                        <div class="empty-icon">🛒</div>
+                        <h3>ตะกร้าสินค้าว่างเปล่า</h3>
+                        <p>ยังไม่มีสินค้าในตะกร้าของคุณ</p>
+                        <a href="index.html" class="btn btn-primary">ไปเลือกซื้อสินค้า</a>
+                    </div>
+                </div>
+
+                <div class="cart-summary-section">
+                    <div class="cart-summary">
+                        <h3>สรุปยอดสั่งซื้อ</h3>
+                        
+                        <div class="summary-row">
+                            <span>ยอดรวมสินค้า:</span>
+                            <span id="summarySubtotal">฿0</span>
+                        </div>
+                        
+                        <div class="summary-row">
+                            <span>ค่าจัดส่ง:</span>
+                            <span id="summaryShipping">ฟรี</span>
+                        </div>
+                        
+                        <div class="summary-row total">
+                            <span>ยอดชำระทั้งหมด:</span>
+                            <span id="summaryTotal">฿0</span>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-note">
+                            <p>💡 สินค้าทุกชิ้นคัดสรรมาจากภาพจริงของคุณ</p>
+                            <p>🚚 จัดส่งฟรีทั่วไทย เมื่อสั่งซื้อครบ ฿500</p>
+                        </div>
+
+                        <div id="checkoutSection">
+                            <button class="btn btn-primary btn-full" id="checkoutBtn" disabled>
+                                💳 ชำระเงินและยืนยันการสั่งซื้อ
+                            </button>
+                            <p class="checkout-note">ระบบชำระเงินจำลองสำหรับเว็บสาธิต</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>✅ การสั่งซื้อสำเร็จ!</h2>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="success-icon">🎉</div>
+                <p class="success-message">ขอบคุณที่เลือกซื้อสินค้าจาก Muja Products</p>
+                <div class="order-details">
+                    <p><strong>หมายเลขคำสั่งซื้อ:</strong> <span id="orderNumber">MJ-0000</span></p>
+                    <p><strong>ยอดรวม:</strong> <span id="orderTotal">฿0</span></p>
+                    <p><strong>วันที่สั่งซื้อ:</strong> <span id="orderDate"></span></p>
+                    <p><strong>สถานะ:</strong> <span class="status-badge">กำลังดำเนินการ</span></p>
+                </div>
+                <p class="success-note">สินค้าจะถูกจัดส่งถึงคุณภายใน 2-3 วันทำการ</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary btn-full" id="continueShopping">กลับไปหน้าหลัก</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
